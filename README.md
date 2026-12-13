@@ -42,6 +42,6 @@ This repository documents setup and troubleshooting only. It does not include em
 
 ## Screenshots
 
-![Xbox Series S Developer Mode screen showing installed emulator apps](xbox-dev-mode-home.png)
+![Xbox Series S Developer Mode screen showing installed emulator apps](xbox-dev-mode-home.PNG)
 
 *Developer Mode screen showing the emulator apps installed on the console.*
