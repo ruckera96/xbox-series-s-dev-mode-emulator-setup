@@ -40,6 +40,8 @@ Developer Mode was enabled, emulator applications were installed through Device 
 
 This repository documents setup and troubleshooting only. It does not include emulator downloads or game files. Use software from sources you trust and only use game content you are authorized to use. Do not publish account credentials, device portal addresses, local network details, or private files.
 
-## Evidence to add
+## Screenshots
 
-Add sanitized screenshots of the Developer Mode environment, Device Portal, and successful file access. Hide usernames, device identifiers, IP addresses, account details, and any personal or copyrighted content before posting publicly.
+![Xbox Series S Developer Mode screen showing installed emulator apps](xbox-dev-mode-home.png)
+
+*Developer Mode screen showing the emulator apps installed on the console.*
