@@ -1,0 +1,17 @@
+## XBSX2: Download PS2 Game Cover Art
+
+These instructions are for **XBSX2**, the PlayStation 2 emulator used in Xbox Developer Mode. XBSX2 can download cover art for games in your library using a URL template.
+
+### Choose a cover style
+
+Use **one** of these URLs in XBSX2’s Cover Downloader.
+
+**Standard 2D covers:**
+
+```text
+https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/${serial}.jpg
+
+**3D covers:**
+
+https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/3d/${serial}.png
+
